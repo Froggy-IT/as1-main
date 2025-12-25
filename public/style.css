@@ -1,0 +1,39 @@
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #fde2e4, #e8f5e9);
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 360px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1, h2, h3 {
+    color: #6a9c89;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+label { display: block; text-align: left; margin-left: 8px; color: #8d6e63; font-weight: 500; }
+input { width: 95%; padding: 10px; margin: 8px 0 15px 0; border-radius: 8px; border: 1px solid #f3c4cc; outline: none; }
+input:focus { border-color: #81c784; }
+button { width: 100%; padding: 12px; background-color: #a8d5ba; color: #2e7d32; border: none; border-radius: 10px; font-size: 16px; cursor: pointer; transition: 0.3s; }
+button:hover { background-color: #94cbb0; }
+a { display: inline-block; margin-top: 15px; color: #c48b9f; text-decoration: none; font-weight: 500; }
+a:hover { text-decoration: underline; }
+
+#result { margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.card { background: #fff; padding: 18px; border-radius: 16px; box-shadow: 0 8px 20px rgba(0,0,0,0.08); border: 1px solid #f3c4cc; text-align: left; }
+.card p { font-size: 14px; color: #5f5f5f; margin: 6px 0; }
+.card img { width: 100%; max-height: 220px; object-fit: cover; border-radius: 12px; margin-bottom: 12px; border: 2px solid #e8f5e9; }
+.news-item { margin-top: 15px; padding-top: 10px; border-top: 1px dashed #f3c4cc; }
+.news-item h4 { font-size: 15px; color: #8d6e63; margin-bottom: 5px; }
+@media (max-width: 480px) { .container { width: 90%; } }
